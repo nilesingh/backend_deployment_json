@@ -1,0 +1,39 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "name": "alice",
+            "age": 22,
+            "course": "Computer Science",
+            "email": "alice@gmail.com"
+        },
+        {
+            "id": 2,
+            "name": "Bob",
+            "age": 24,
+            "course": "Maths",
+            "email": "bob@gmail.com"
+        },
+        {
+            "id": 3,
+            "name": "charlie",
+            "age": 25,
+            "course": "Full stack",
+            "email": "charlie@gmail.com"
+        },
+        {
+            "id": 4,
+            "name": "david",
+            "age": 21,
+            "course": "Chemistry",
+            "email": "david@gmail.com"
+        },
+        {
+            "id": 5,
+            "name": "Neels",
+            "age": 23,
+            "course": "Bio",
+            "email": "Neels@gmail.com"
+        }
+    ]
+}
